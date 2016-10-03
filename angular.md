@@ -9,7 +9,7 @@ Recht wichtig bei Angular ist eine moderne Verwendung von JavaScript.
 Das heißt ab dem Standard ES2015 und in Kombination mit [TypeScript](http://www.typescriptlang.org/).
 
 Daher erst einmal ein paar Links hierzu:
-* [Einsteigerkurs in JavaScript von Codecademy](https://www.codecademy.com/learn/javascript)
+* [Einsteigerkurs in JavaScript von Codecademy](https://www.codecademy.com/learn/javascript) (Wird am 6.10. komplett überarbeitet)
 * [Weitere Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
 * [TypeScript auf EdX](https://www.edx.org/course/introduction-typescript-microsoft-dev201x-1)
 * [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
