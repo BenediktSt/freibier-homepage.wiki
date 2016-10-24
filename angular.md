@@ -20,8 +20,18 @@ Daher erst einmal ein paar Links hierzu:
 * [Angular2 Kurs von Angularclass](http://courses.angularclass.com/courses/angular-2-fundamentals/lectures/1066668)
 * [MVA Introduction to Angular2](https://mva.microsoft.com/en-US/training-courses/introduction-to-angular-20-16540?l=cdKMEZyfC_906218965)
 
-## TypeScript
-Ein paar seperate Typescript links
-* [TypeScript auf EdX](https://www.edx.org/course/introduction-typescript-microsoft-dev201x-1)
-* [MVA Typescript 1.0 Einführung](https://mva.microsoft.com/de-de/training-courses/typescript-10-einfhrung-11067?l=nF8T9EIAB_4004984382)
-* [MVA Typescript mit Angular](https://mva.microsoft.com/en-US/training-courses/angular-applications-with-typescript-14330?l=C9DsEeLgB_7404668937)
+## Weiterführende Links
+Angular2 template syntax:
+* [Angular2 Template Syntax](http://blog.thoughtram.io/angular/2015/08/11/angular-2-template-syntax-demystified-part-1.html)
+Angular Pipes (vgl. Filter in angular1):
+* [Angular IO Pipes](https://angular.io/docs/ts/latest/guide/pipes.html)
+* [Custom Pipes Angular 2](https://medium.com/@jecelynyeen/create-a-globally-available-custom-pipe-in-angular2-849d9eb1f2e9#.6yc3v1g1u)
+View Kapselung:
+* [Shadow Dom Strategies in Angular2](http://blog.thoughtram.io/angular/2015/06/29/shadow-dom-strategies-in-angular2.html)
+Dependency Injection/Providers:
+* [Multi Providers in Angular2](http://blog.thoughtram.io/angular2/2015/11/23/multi-providers-in-angular-2.html)
+Validatoren:
+* [Custom Validators in Angular2](http://blog.thoughtram.io/angular/2016/03/14/custom-validators-in-angular-2.html)
+Routing:
+* [Angular Router](http://victorsavkin.com/post/145672529346/angular-router)
+* [routing in Angular](http://blog.thoughtram.io/angular/2016/06/14/routing-in-angular-2-revisited.html)
