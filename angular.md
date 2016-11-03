@@ -13,6 +13,8 @@ Daher erst einmal ein paar Links hierzu:
 * [Weitere Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
 * [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
 * [Kurze Videos zu ein paar Codinge Guides in JavaScript](http://courses.angularclass.com/courses/modern-javascript/lectures/1296748)
+* [Modern JavaScript auf AngularClass](http://courses.angularclass.com/courses/modern-javascript/)
+
 
 ## Angular
 > Bei Angular2 muss ich mal noch etwas schaun, da das noch nicht so lange drausen ist, und viele seiten noch auf die alten RCs ausgelgt sind
