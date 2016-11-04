@@ -8,19 +8,21 @@ Das [Get Started](https://angular.io/docs/ts/latest/quickstart.html) gibt auch s
 Recht wichtig bei Angular ist eine moderne Verwendung von JavaScript.
 Das heißt ab dem Standard ES2015 und in Kombination mit [TypeScript](http://www.typescriptlang.org/).
 
-Daher erst einmal ein paar Links hierzu:
-* [Einsteigerkurs in JavaScript von Codecademy](https://www.codecademy.com/learn/javascript) (Wird am 6.10. komplett überarbeitet)
-* [Weitere Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
-* [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
-* [Kurze Videos zu ein paar Codinge Guides in JavaScript](http://courses.angularclass.com/courses/modern-javascript/lectures/1296748)
-* [Modern JavaScript auf AngularClass](http://courses.angularclass.com/courses/modern-javascript/)
+## Lernreihenfolge
+Eine mögliche, sinnvolle Reihenfolge, in der man die ganzen Tutorials abhandelt:
+* [Einsteigerkurs in JavaScript von Codecademy.](https://www.codecademy.com/learn/javascript)
+* [Modern JavaScript auf AngularClass](http://courses.angularclass.com/courses/modern-javascript/). Mit Broswerless JS anfangen. Dann Features, dann Typescript.
+* Parallel in [Sublime Text] (https://www.sublimetext.com/) oder [Visual Studio Code] (http://code.visualstudio.com/B?utm_expid=101350005-31.YsqwCVJESWmc4UCMDLsNRw.1) einarbeiten
+* [Getting started] (https://angular.io/docs/ts/latest/quickstart.html) machen.
+* [Tutorial.] (https://angular.io/docs/ts/latest/tutorial/)
 
-
-## Angular
-> Bei Angular2 muss ich mal noch etwas schaun, da das noch nicht so lange drausen ist, und viele seiten noch auf die alten RCs ausgelgt sind
-
+## Veraltet und nicht verwendet.
 * [Angular2 Kurs von Angularclass](http://courses.angularclass.com/courses/angular-2-fundamentals/lectures/1066668)
 * [MVA Introduction to Angular2](https://mva.microsoft.com/en-US/training-courses/introduction-to-angular-20-16540?l=cdKMEZyfC_906218965)
+* [Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
+* [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
+* [Kurze Videos zu ein paar Codinge Guides in JavaScript](http://courses.angularclass.com/courses/modern-javascript/lectures/1296748)
+
 
 ## Weiterführende Links
 Angular2 template syntax:
