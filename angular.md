@@ -16,22 +16,6 @@ Eine mögliche, sinnvolle Reihenfolge, in der man die ganzen Tutorials abhandelt
 * [Getting started] (https://angular.io/docs/ts/latest/quickstart.html) machen.
 * [Tutorial.] (https://angular.io/docs/ts/latest/tutorial/)
 
-## Veraltet oder nicht verwendet.
-* [Angular2 Kurs von Angularclass](http://courses.angularclass.com/courses/angular-2-fundamentals/lectures/1066668)
-* [MVA Introduction to Angular2](https://mva.microsoft.com/en-US/training-courses/introduction-to-angular-20-16540?l=cdKMEZyfC_906218965)
-* [Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
-* [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
-* [Kurze Videos zu ein paar Codinge Guides in JavaScript](http://courses.angularclass.com/courses/modern-javascript/lectures/1296748)
-
-TypeScript:
-* [Docs](https://www.typescriptlang.org/docs/)
-* [Buch](https://github.com/basarat/typescript-book)
-* [TypeScript auf EdX](https://www.edx.org/course/introduction-typescript-microsoft-dev201x-1)
-* [MVA Typescript 1.0 Einführung](https://mva.microsoft.com/de-de/training-courses/typescript-10-einfhrung-11067?l=nF8T9EIAB_4004984382)
-* [MVA Typescript mit Angular](https://mva.microsoft.com/en-US/training-courses/angular-applications-with-typescript-14330?l=C9DsEeLgB_7404668937)
-* [Modern JavaScript auf AngularClass. U. A. mit Typescript](http://courses.angularclass.com/courses/modern-javascript/)
-
-
 ## Weiterführende Links
 Angular2 template syntax:
 * [Angular2 Template Syntax](http://blog.thoughtram.io/angular/2015/08/11/angular-2-template-syntax-demystified-part-1.html)
@@ -47,3 +31,18 @@ Validatoren:
 Routing:
 * [Angular Router](http://victorsavkin.com/post/145672529346/angular-router)
 * [routing in Angular](http://blog.thoughtram.io/angular/2016/06/14/routing-in-angular-2-revisited.html)
+
+## Veraltet oder nicht verwendet.
+* [Angular2 Kurs von Angularclass](http://courses.angularclass.com/courses/angular-2-fundamentals/lectures/1066668)
+* [MVA Introduction to Angular2](https://mva.microsoft.com/en-US/training-courses/introduction-to-angular-20-16540?l=cdKMEZyfC_906218965)
+* [Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
+* [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
+* [Kurze Videos zu ein paar Codinge Guides in JavaScript](http://courses.angularclass.com/courses/modern-javascript/lectures/1296748)
+
+TypeScript:
+* [Docs](https://www.typescriptlang.org/docs/)
+* [Buch](https://github.com/basarat/typescript-book)
+* [TypeScript auf EdX](https://www.edx.org/course/introduction-typescript-microsoft-dev201x-1)
+* [MVA Typescript 1.0 Einführung](https://mva.microsoft.com/de-de/training-courses/typescript-10-einfhrung-11067?l=nF8T9EIAB_4004984382)
+* [MVA Typescript mit Angular](https://mva.microsoft.com/en-US/training-courses/angular-applications-with-typescript-14330?l=C9DsEeLgB_7404668937)
+* [Modern JavaScript auf AngularClass. U. A. mit Typescript](http://courses.angularclass.com/courses/modern-javascript/)
