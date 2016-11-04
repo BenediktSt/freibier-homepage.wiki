@@ -11,7 +11,7 @@ Das heißt ab dem Standard ES2015 und in Kombination mit [TypeScript](http://www
 ## Lernreihenfolge
 Eine mögliche, sinnvolle Reihenfolge, in der man die ganzen Tutorials abhandelt:
 * [Einsteigerkurs in JavaScript von Codecademy.](https://www.codecademy.com/learn/javascript)
-* [Modern JavaScript auf AngularClass](http://courses.angularclass.com/courses/modern-javascript/). Mit Broswerless JS anfangen. Dann Features, dann Typescript.
+* [Modern JavaScript auf AngularClass](http://courses.angularclass.com/courses/modern-javascript/). Mit Broswerless JS anfangen. Dann Features, dann Typescript. (Rest ignorieren?)
 * Parallel in [Sublime Text] (https://www.sublimetext.com/) oder [Visual Studio Code] (http://code.visualstudio.com/B?utm_expid=101350005-31.YsqwCVJESWmc4UCMDLsNRw.1) einarbeiten
 * [Getting started] (https://angular.io/docs/ts/latest/quickstart.html) machen.
 * [Tutorial.] (https://angular.io/docs/ts/latest/tutorial/)
