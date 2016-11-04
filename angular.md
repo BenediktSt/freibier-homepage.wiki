@@ -22,6 +22,7 @@ Eine mögliche, sinnvolle Reihenfolge, in der man die ganzen Tutorials abhandelt
 * [Kurse auf Codeschool](https://www.codeschool.com/learn/javascript)
 * [Generel ein paar ganz gute Sprach-Tutorials](https://www.youtube.com/channel/UCJYhP1lceSUc1bg0LRBUvqA)
 * [Kurze Videos zu ein paar Codinge Guides in JavaScript](http://courses.angularclass.com/courses/modern-javascript/lectures/1296748)
+
 TypeScript:
 * [Docs](https://www.typescriptlang.org/docs/)
 * [Buch](https://github.com/basarat/typescript-book)
